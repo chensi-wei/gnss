@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="gnss/gnss.vcxproj" Id="0f49a9e1-ef0f-4f81-8bb2-1712aab1ffad" />
+</Solution>
